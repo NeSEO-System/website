@@ -1,0 +1,5 @@
+# NeSEO: all search engines and AI assistants are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://neseo-system.com/sitemap.xml
