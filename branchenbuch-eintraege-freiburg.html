@@ -29,6 +29,9 @@
    },
    "about": {
     "@id": "https://neseo-system.com/#business"
+   },
+   "author": {
+    "@id": "https://neseo-system.com/#nils"
    }
   },
   {
@@ -51,19 +54,31 @@
   {
    "@type": "Service",
    "name": "Branchenbuch-Einträge",
-   "description": "Einträge und Korrekturen in Branchenbüchern und Kartendiensten für lokale Unternehmen in Freiburg.",
+   "description": "Einträge und Korrekturen in Branchenbüchern und Kartendiensten für Handwerksbetriebe in ganz Deutschland.",
    "url": "https://neseo-system.com/branchenbuch-eintraege-freiburg.html",
    "provider": {
     "@id": "https://neseo-system.com/#business"
    },
-   "areaServed": {
-    "@type": "City",
-    "name": "Freiburg im Breisgau"
-   },
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "Germany"
+    },
+    {
+     "@type": "City",
+     "name": "Freiburg im Breisgau"
+    }
+   ],
    "offers": {
     "@type": "Offer",
     "price": "499",
-    "priceCurrency": "EUR"
+    "priceCurrency": "EUR",
+    "priceSpecification": {
+     "@type": "PriceSpecification",
+     "price": "499",
+     "priceCurrency": "EUR",
+     "valueAddedTaxIncluded": false
+    }
    }
   },
   {
@@ -94,6 +109,53 @@
      }
     }
    ]
+  },
+  {
+   "@type": "ProfessionalService",
+   "@id": "https://neseo-system.com/#business",
+   "name": "NeSEO",
+   "description": "NeSEO aus Freiburg bringt Handwerksbetriebe in ganz Deutschland in 90 Tagen in die Top 3 bei Google Maps.",
+   "url": "https://neseo-system.com/",
+   "telephone": "+49 152 0459 0242",
+   "email": "neseo.system@gmail.com",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Freiburg im Breisgau",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE"
+   },
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "Germany"
+    },
+    {
+     "@type": "City",
+     "name": "Freiburg im Breisgau"
+    }
+   ],
+   "founder": {
+    "@id": "https://neseo-system.com/#nils"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://neseo-system.com/#nils",
+   "name": "Nils Ledernez",
+   "url": "https://neseo-system.com/ueber-uns.html",
+   "image": "https://neseo-system.com/nils-ledernez.jpg",
+   "jobTitle": "Gründer",
+   "description": "Gründer von NeSEO. Hat sich SEO selbst beigebracht und eigene Websites bei Google nach vorne gebracht.",
+   "worksFor": {
+    "@id": "https://neseo-system.com/#business"
+   },
+   "knowsAbout": [
+    "Local SEO",
+    "Google Unternehmensprofil",
+    "Google Maps Ranking",
+    "Website-SEO für lokale Suchen",
+    "Branchenbuch-Einträge"
+   ]
   }
  ]
 }
@@ -119,7 +181,9 @@
     <div class="wrap narrow">
       <p class="crumbs"><a href="./">NeSEO</a> › Branchenbuch-Einträge</p>
       <h1>Branchenbuch-Einträge in Freiburg: damit Google dir glaubt</h1>
+      <p class="byline">Von <a href="ueber-uns.html" rel="author">Nils Ledernez</a>, Gründer von NeSEO</p>
       <p class="lead">Google schaut, ob andere vertrauenswürdige Seiten dein Unternehmen kennen. Je mehr gute Seiten mit denselben Daten auf dich zeigen, desto sicherer ist sich Google.</p>
+      <p class="answer"><strong>Kurz gesagt:</strong> Wir tragen dich bei den Diensten ein, die für Freiburg zählen, mit überall denselben Daten, und korrigieren alte, falsche Einträge. Das gehört zu den 499 € einmalig, mit Geld-zurück-Garantie nach 90 Tagen.</p>
     </div>
   </section>
 
@@ -128,10 +192,10 @@
       <p>In der Fachsprache heißen sie Citations: Erwähnungen deines Unternehmens mit Name, Adresse und Telefonnummer auf anderen Seiten. Branchenbücher, Kartendienste, Verzeichnisse. Für Google sind sie ein Beweis, dass es dich wirklich gibt.</p>
       <p>Der Haken: Die Daten müssen überall gleich sein. Alte Telefonnummer bei Gelbe Seiten, falsche Hausnummer bei Yelp, anderer Firmenname bei Apple Maps? Dann weiß Google nicht, welche Version stimmt. Und zeigt lieber jemand anderen.</p>
 
-      <h2>Qualität statt Masse</h2>
+      <h2>Branchenbuch-Einträge: Qualität statt Masse</h2>
       <p>Es gibt Anbieter, die dir 200 Einträge für ein paar Euro verkaufen. Die meisten davon sind wertlos. Ein starker Eintrag bringt mehr als 50 schwache. Wir konzentrieren uns auf die, die zählen.</p>
 
-      <h2>Die wichtigsten Einträge</h2>
+      <h2>Die wichtigsten Branchenbuch-Einträge für Freiburg</h2>
       <table>
         <tr><th>Dienst</th><th>Warum</th></tr>
         <tr><td>Bing Places + Bing Webmaster Tools</td><td>Bing ist eine der Quellen, auf die sich ChatGPT stützt.</td></tr>
@@ -139,7 +203,7 @@
         <tr><td>Yelp</td><td>Wird von KI-Assistenten gern zitiert.</td></tr>
         <tr><td>Foursquare</td><td>Liefert Daten an viele andere Dienste.</td></tr>
         <tr><td>Gelbe Seiten, Das Örtliche, 11880</td><td>Die klassischen deutschen Verzeichnisse, bei Google gut angesehen.</td></tr>
-        <tr><td>Branchenverzeichnisse</td><td>Je nach Branche, z. B. Handwerkerportale oder Arztverzeichnisse.</td></tr>
+        <tr><td>Branchenverzeichnisse</td><td>Je nach Gewerk, z. B. Handwerkerportale.</td></tr>
       </table>
 
       <h2>Die Verzeichnisse, die Google dir selbst verrät</h2>
@@ -149,6 +213,10 @@
       <h2>Was du dafür tun musst</h2>
       <p>Bei vielen Diensten kommt eine Bestätigungsmail oder ein Code an dich. Wir sagen dir genau, wann und wo du klicken musst. Damit es dich nicht überrollt, verteilen wir das über ein paar Wochen.</p>
       <p>Einträge brauchen Zeit. Jeder Dienst schaltet in seinem eigenen Tempo frei. Deshalb steigst du über Wochen langsam nach oben, statt über Nacht. Das ist normal, und es ist in unseren 90 Tagen schon eingeplant.</p>
+
+      <h2>Für wen ist das, und für wen nicht?</h2>
+<p><strong>Für dich:</strong> Du hast einen Handwerksbetrieb in Deutschland, und deine Kunden kommen aus der Nähe. Dachdecker, Elektriker, Installateure, Maler, Schreiner, Fliesenleger. Wenn deine Kunden „[dein Handwerk] [deine Stadt]“ googeln, zum Beispiel „Dachdecker Freiburg“, ist das dein Kanal.</p>
+<p><strong>Nicht für dich:</strong> Du bist kein Handwerksbetrieb. Oder du willst in einer Stadt ranken, in der du nicht arbeitest. Google schaut bei Maps auf die Entfernung. Mit Sitz in Freiburg in Offenburg ganz oben zu stehen, ist fast unmöglich.</p>
 
       <h2>Häufige Fragen</h2>
       <div class="faq-item"><h3>Wie viele Branchenbuch-Einträge brauche ich?</h3><p>Weniger als du denkst. Die wichtigen zehn bis zwanzig mit identischen Daten bringen mehr als hunderte schwache Einträge.</p></div>
@@ -167,7 +235,8 @@
         <li><a href="google-unternehmensprofil-optimieren-freiburg.html">Google Unternehmensprofil optimieren</a></li>
         <li><a href="website-seo-freiburg.html">Website-SEO für lokale Suchen</a></li>
         <li><a href="seo-kosten-freiburg.html">Was kostet SEO in Freiburg?</a></li>
-      </ul>
+      <li><a href="seo-fuer-handwerker-freiburg.html">SEO für Handwerker in Freiburg: dein Gewerk</a></li>
+</ul>
     </div>
   </article>
 </main>
@@ -175,13 +244,15 @@
 <footer class="site-foot" style="padding-top:36px">
   <div class="wrap">
     <address>
-      <strong>NeSEO</strong> · SEO Agentur in Freiburg im Breisgau<br>
-      <a href="mailto:neseo.system@gmail.com">neseo.system@gmail.com</a>
+      <strong>NeSEO</strong> · Freiburg im Breisgau<br>
+      <a href="tel:+4915204590242">+49 152 0459 0242</a> · <a href="mailto:neseo.system@gmail.com">neseo.system@gmail.com</a>
     </address>
     <nav aria-label="Seiten">
       <a href="./">Startseite</a>
       <a href="local-seo-freiburg.html">Leistungen</a>
       <a href="seo-kosten-freiburg.html">Kosten</a>
+      <a href="ueber-uns.html">Über uns</a>
+      <a href="kontakt.html">Kontakt</a>
       <a href="impressum.html">Impressum</a>
       <a href="datenschutz.html">Datenschutz</a>
     </nav>

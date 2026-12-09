@@ -42,6 +42,8 @@
     new FormData(form).forEach(function (value, key) {
       data[key] = value;
     });
+    // The redirect field is only for visitors without JavaScript (plain form POST).
+    delete data.redirect;
 
     form.setAttribute('data-sending', '1');
     if (btn) {
